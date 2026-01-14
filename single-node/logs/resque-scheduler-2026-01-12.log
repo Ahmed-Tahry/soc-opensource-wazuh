@@ -1,0 +1,2 @@
+[2026-01-12 21:35:08] main.INFO: *** Starting scheduler worker 42ff86c1e478:600:_schdlr_ {"type":"start","worker":"42ff86c1e478:600","queues":["_schdlr_"]} []
+[2026-01-12 21:35:08] main.INFO: Starting worker 42ff86c1e478:600:_schdlr_ {"type":"start","worker":"42ff86c1e478:600:_schdlr_"} []

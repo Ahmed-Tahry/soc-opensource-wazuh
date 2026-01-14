@@ -1,0 +1,8 @@
+[2026-01-13 08:40:36] main.INFO: *** Starting scheduler worker 18aabde4cc61:628:_schdlr_ {"type":"start","worker":"18aabde4cc61:628","queues":["_schdlr_"]} []
+[2026-01-13 08:40:36] main.INFO: Starting worker 18aabde4cc61:628:_schdlr_ {"type":"start","worker":"18aabde4cc61:628:_schdlr_"} []
+[2026-01-13 09:07:36] main.INFO: *** Starting scheduler worker 3949ea3abd2d:547:_schdlr_ {"type":"start","worker":"3949ea3abd2d:547","queues":["_schdlr_"]} []
+[2026-01-13 09:07:36] main.INFO: Starting worker 3949ea3abd2d:547:_schdlr_ {"type":"start","worker":"3949ea3abd2d:547:_schdlr_"} []
+[2026-01-13 09:39:39] main.INFO: *** Starting scheduler worker 41e492e15cc1:709:_schdlr_ {"type":"start","worker":"41e492e15cc1:709","queues":["_schdlr_"]} []
+[2026-01-13 09:39:39] main.INFO: Starting worker 41e492e15cc1:709:_schdlr_ {"type":"start","worker":"41e492e15cc1:709:_schdlr_"} []
+[2026-01-13 10:37:33] main.INFO: *** Starting scheduler worker c1b410f6d3e1:557:_schdlr_ {"type":"start","worker":"c1b410f6d3e1:557","queues":["_schdlr_"]} []
+[2026-01-13 10:37:33] main.INFO: Starting worker c1b410f6d3e1:557:_schdlr_ {"type":"start","worker":"c1b410f6d3e1:557:_schdlr_"} []
